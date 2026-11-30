@@ -1,0 +1,10 @@
+NEXORA DIGITAL — ARQUIVOS CORRIGIDOS PARA DEPLOY
+
+IMPORTANTE: Faça upload DOS ARQUIVOS DESTA PASTA para a RAIZ do repositório (não envie só index.html).
+index.html, styles.css e script.js devem estar lado a lado.
+No Render Static Site: Build Command vazio; Publish Directory: .
+Após deploy, abra https://SEU-SITE.onrender.com/styles.css e confirme que aparece código CSS.
+Depois faça Ctrl+Shift+R no site.
+
+ATENÇÃO: esta versão inclui servidor Python e CRM. Render Static Site NÃO executa server.py.
+Para CRM use serviço Python com persistência e segurança adequadas; NÃO publique o CRM com SQLite efêmero para dados reais.
